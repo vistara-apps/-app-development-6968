@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: hsl(210, 30%, 8%);
+    color: hsl(210, 20%, 95%);
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(hsl(210, 20%, 14%), hsl(210, 20%, 14%)) padding-box,
+                linear-gradient(45deg, hsl(160, 70%, 45%), hsl(280, 70%, 60%)) border-box;
+    border: 1px solid transparent;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-250 hover:bg-blue-600 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-surface text-text-primary px-6 py-3 rounded-lg font-semibold border border-border transition-all duration-250 hover:bg-card active:scale-95;
+  }
+}
